@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.npm/
+.yarn/
+
+# Environment
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production.local
+
+# Build artifacts
+.next/
+dist/
+build/
+out/
+.cache/
+
+# Archives
+*.zip
+*.tar.gz
+*.tar
+*.gz
+
+# Design source files
+assets/*.psd
+assets/*.ai
+assets/*.sketch
+assets/*.fig
+assets/raw/
+
+# Tests
+*.test.js
+*.spec.js
+__tests__/
+coverage/
+
+# Editor / OS
+.DS_Store
+Thumbbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Git
+.git/
+.gitignore
+*.log
+
+# CI
+.github/
